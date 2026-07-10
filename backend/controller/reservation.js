@@ -15,13 +15,13 @@ const send_reservation = async (req, res, next) => {
       message: "Reservation Sent Successfully!",
     });
   } catch (error) {
-    // Handle Mongoose validation errors
+    console.error("RESERVATION CREATE ERROR:", error);
+
     if (error.name === 'ValidationError') {
-      const validationErrors = Object.values(error.errors).map(err => err.message);
+      const validationErrors = Object.values(error.errors).map((err) => err.message);
       return next(new ErrorHandler(validationErrors.join(', '), 400));
     }
 
-    // Handle other errors
     return next(error);
   }
 };

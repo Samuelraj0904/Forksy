@@ -13,7 +13,7 @@ app.use(
   cors({
     origin: [
       process.env.FRONTEND_URL,
-      "https://online-restaurant-booking-system-xq.vercel.app",
+      "https://forksy-psi.vercel.app/",
       "http://localhost:5173",
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
@@ -32,8 +32,6 @@ app.get("/", (req, res) => {
     message: "HELLO WORLD AGAIN",
   });
 });
-
-dbConnection();
 
 app.use(errorMiddleware);
 

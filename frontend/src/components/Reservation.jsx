@@ -16,9 +16,11 @@ const Reservation = () => {
   const handleReservation = async (e) => {
     e.preventDefault();
 
+    const baseURL = import.meta.env.VITE_API_URL || "http://localhost:4000";
+
     try {
       const { data } = await axios.post(
-        "https://onlinerestaurantbookingsystem.onrender.com/api/v1/reservation/send",
+        `${baseURL}/api/v1/reservation/send`,
         { firstName, lastName, email, phone, date, time },
         {
           headers: {

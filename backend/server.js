@@ -1,5 +1,18 @@
 import app from "./app.js";
+import { dbConnection } from "./database/dbConnection.js";
 
-app.listen(process.env.PORT, ()=>{
-    console.log(`SERVER HAS STARTED AT PORT ${process.env.PORT}`);
-})
+const PORT = process.env.PORT || 4000;
+
+const startServer = async () => {
+  try {
+    await dbConnection();
+    app.listen(PORT, () => {
+      console.log(`SERVER HAS STARTED AT PORT ${PORT}`);
+    });
+  } catch (error) {
+    console.error("Failed to start server:", error);
+    process.exit(1);
+  }
+};
+
+startServer();
