@@ -5,19 +5,19 @@
                 "id": 1,
                 "image": "./quality_food.svg",
                 "title": "QUALITY FOOD",
-                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis repellendus officia qui repellat." 
+                "description": "Discover the best food, reserve your table in seconds, and enjoy a seamless dining experience with our easy-to-use booking platform." 
             },
             {
                 "id": 2,
                 "image": "./super_taste.svg",
                 "title": "SUPER TASTE",
-                "description": "Lorem ipsum dolor sit amet consectetur, adipisicing sit amet elit. Sit voluptates quaerat pariatur." 
+                "description": "Savor the rich taste of expertly prepared meals made from the finest ingredients. Our chefs combine quality, freshness, and creativity to ensure every dish delights your taste buds." 
             },
             {
                 "id": 3,
                 "image": "./fast_delivery.svg",
                 "title": "FAST DELIVERY",
-                "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis repellendus officia qui repellat." 
+                "description": "Enjoy fast, reliable, and hassle-free food delivery right to your doorstep. We ensure every order is delivered fresh, hot, and on time for the best dining experience." 
             }
         ],
         "dishes": [

@@ -5,7 +5,7 @@ const Footer = () => {
     <footer>
       <div className="container">
         <div className="banner">
-          <div className="left">GoBite</div>
+          <div className="left">Forksy</div>
           <div className="right">
             <p>Vizag</p>
             <p>Open: 05:00 PM - 12:00 AM</p>
@@ -13,10 +13,10 @@ const Footer = () => {
         </div>
         <div className="banner">
           <div className="left">
-            <p>Developed By gangesh yadav</p>
+            <p>Developed By Samuel</p>
           </div>
           <div className="right">
-            <p>All Rights Reserved By gangesh yadav.</p>
+            <p>All Rights Reserved By Samuel.</p>
           </div>
         </div>
       </div>

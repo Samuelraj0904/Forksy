@@ -13,13 +13,7 @@ const About = () => {
               <p>The only thing we're serious about is food.</p>
             </div>
             <p className="mid">
-              Lorem ipsum dolor sit, amet consectetur adipisicing elit.
-              Provident possimus optio adipisci dolores impedit illum iusto
-              perferendis, laudantium quod accusamus consequuntur consectetur,
-              tempore nulla error iure reiciendis dolorem assumenda.
-              Necessitatibus fugit asperiores totam rem esse exercitationem
-              iusto ipsum qui dolore ex, accusantium repellat mollitia
-              repellendus.
+             Welcome to our Online Restaurant Booking System. We make it easy to discover your favorite food items, reserve tables in advance, and enjoy a hassle-free dining experience. Browse a variety of restaurants, check food items, and book your table in just a few clicks. Whether you're planning a family dinner, a business meeting, or a special celebration, we're here to make your reservation simple and convenient.
             </p>
             <Link to={"/"}>
               Explore Menu{" "}

@@ -7,7 +7,7 @@ const Menu = () => {
         <div className="container">
             <div className="heading_section">
                 <h1 className="heading">POPULAR DISHES</h1>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga, iusto dolorem! Voluptatibus ipsum nam mollitia architecto. Soluta pariatur eius et recusandae veritatis. Quasi, et molestias!</p>
+                <p>Experience hassle-free restaurant reservations with our easy-to-use platform. Find the perfect place to dine, book your table in seconds, and enjoy memorable meals with family and friends.!</p>
             </div>
             <div className="dishes_container">
                 {
