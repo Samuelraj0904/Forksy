@@ -16,7 +16,7 @@ const Reservation = () => {
   const handleReservation = async (e) => {
     e.preventDefault();
 
-    const baseURL = import.meta.env.VITE_API_URL || "http://localhost:4000";
+    const baseURL = import.meta.env.VITE_API_URL || "https://forksy.onrender.com";
 
     try {
       const { data } = await axios.post(

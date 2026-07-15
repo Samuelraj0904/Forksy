@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: forksy-backend
+    env: node
+    plan: free
+    root: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGO_URI
+        value: ""
+      - key: FRONTEND_URL
+        value: ""
+
+  - type: static
+    name: forksy-frontend
+    plan: free
+    root: frontend
+    buildCommand: npm install && npm run build
+    publishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        value: ""
